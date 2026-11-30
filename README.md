@@ -18,22 +18,22 @@ For the past **15+ years** I've been building **desktop, web, and mobile** appli
 If you're here to view my work experience, you can [compile my CV yourself here](https://github.com/okisioli/my-cv), or download it in [light](https://okisioli.github.io/my-cv/cv-light.pdf) or [dark](https://okisioli.github.io/my-cv/cv-dark.pdf) mode. Otherwise, here's a short summary of the things I've worked on:
 
 ### On The Clock
-- Live TV graphics, playout & production switching
-- WPF UI for military training & simulation software
+- Live TV graphics, playout & production switching for [Chyron](https://chyron.com/)
+- WPF UI for military training & simulation software for [Bagira Systems](https://www.bagirasys.com/)
+- Hiring app with Snapchat-style stories for [Cleevio](https://cleevio.com/)
 - Desktop forex trading platform
-- Hiring app with Snapchat-style stories
 - Crypto insights app for Android
 - YouWakeMe, a double AppParade winner and a social alarm clock
-- Websites & internal tools for Masaryk University’s law faculty
+- Websites & internal tools for Masaryk University’s [faculty of law](https://www.law.muni.cz/content/en/)
 - .NET UI debugger for apps mixing WPF & WinForms
 - Front-end & design for an early Slovak take on Groupon
 
 ### Pet Projects
 - Telegram bot that translates, transcribes voice notes & talks back
 - Associated web tool that subtitles social media content (Reels, etc.)
+- Android app that turns camera roll clips into live wallpapers, rotating them on every unlock 
 - Spending tracker with an AI twist, built with Avalonia
 - Restaurant ratings & discovery app, built with Spring Boot
-- Android app that turns camera roll clips into live wallpapers, rotating them on every unlock
 
 ## 🛠️ Core Stack
 
