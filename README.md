@@ -29,9 +29,10 @@ If you're here to view my work experience, you can [compile my CV yourself here]
 - Front-end & design for an early Slovak take on Groupon
 
 ### Pet Projects
+- Android app that turns camera roll clips into live wallpapers, rotating them on every unlock
+- Spotify-integrated cross-platform app with a different approach to music organization
 - Telegram bot that translates, transcribes voice notes & talks back
 - Associated web tool that subtitles social media content (Reels, etc.)
-- Android app that turns camera roll clips into live wallpapers, rotating them on every unlock 
 - Spending tracker with an AI twist, built with Avalonia
 - Restaurant ratings & discovery app, built with Spring Boot
 
