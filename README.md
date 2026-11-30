@@ -33,8 +33,8 @@ If you're here to view my work experience, you can [compile my CV yourself here]
 - Spotify-integrated cross-platform app with a different approach to music organization
 - Telegram bot that translates, transcribes voice notes & talks back
 - Associated web tool that subtitles social media content (Reels, etc.)
-- Spending tracker with an AI twist, built with Avalonia
-- Restaurant ratings & discovery app, built with Spring Boot
+- Personal spending and finance tracker with an AI twist
+- Restaurant ratings & discovery app with an unique approach to ranking
 
 ## 🛠️ Core Stack
 
