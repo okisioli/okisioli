@@ -29,12 +29,12 @@ If you're here to view my work experience, you can [compile my CV yourself here]
 - Front-end & design for an early Slovak take on Groupon
 
 ### Pet Projects
-- Android app that turns camera roll clips into live wallpapers, rotating them on every unlock
-- Spotify-integrated cross-platform app providing a different way to organize your music
-- Telegram bot that translates, transcribes voice notes & talks back
-- Associated web tool that subtitles social media content (Reels, etc.)
-- Personal spending and finances tracker with an AI twist
-- Restaurant ratings & discovery app with an unique approach to ranking
+- Android app that turns **camera roll clips into live wallpapers**, rotating them on every unlock
+- **Spotify**-integrated cross-platform app providing a **different way to organize your music**
+- **Telegram bot that translates**, transcribes voice notes & talks back
+- Associated web tool that **subtitles social media content** (Reels, etc.)
+- **Personal spending** and finances tracker with an **AI twist**
+- **Restaurant ratings** & discovery app with an **unique approach** to ranking
 
 ## 🛠️ Core Stack
 
