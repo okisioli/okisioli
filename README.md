@@ -2,7 +2,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&color=2CE19D&vCenter=true&repeat=false&width=435&height=40&lines=%E2%96%88++Senior+Software+Engineer)](https://git.io/typing-svg)
 
-For the past **15+ years** I've been building **desktop, web, and mobile** applications across the **full software stack**, for the better part of it in the .NET ecosystem. Currently, I'm focused on cloud-native development and **practical AI-assisted engineering**.
+For the past **15+ years** I've been building **desktop, web, and mobile** applications across the **full software stack**, for the better part of the time in the .NET ecosystem. I love polished UIs as much as reliable backends, and lately, I'm shifting towards cloud-native development and **practical AI-assisted engineering**.
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&color=2CE19D&width=435&lines=%3E+backend%2C+desktop%2C+mobile;%3E+C%23%2C+ASP.NET+Core%2C+Entity+Framework;%3E+REST+API%2C+gRPC%2C+PostgreSQL;%3E+Java%2C+Spring+Boot%2C+JOOQ;%3E+WPF%2C+Avalonia%2C+MAUI%2C+Xamarin;%3E++Android%2C+Jetpack%2C+Flutter)](https://git.io/typing-svg)
 ## 🚀 What I Do
@@ -15,7 +15,11 @@ For the past **15+ years** I've been building **desktop, web, and mobile** appli
 
 ## 💼 Work Experience
 
-If you're here to view my work experience, you can [compile my CV yourself here](https://github.com/okisioli/my-cv), or download it in [light](https://okisioli.github.io/my-cv/cv-light.pdf) or [dark](https://okisioli.github.io/my-cv/cv-dark.pdf) mode. Otherwise, here's a short summary of the things I've worked on:
+If you're here to view my work experience, you can...
+- 🏗️ [Compile my CV yourself here](https://github.com/okisioli/my-cv) (just for fun)<br/>
+- 📄 **Download the PDF** in [light](https://okisioli.github.io/my-cv/cv-light.pdf) or [dark](https://okisioli.github.io/my-cv/cv-dark.pdf) mode.<br/>
+
+For now, here's a short overview of the things I've worked on:
 
 ### On The Clock
 - Live TV graphics, playout & production switching for [Chyron](https://chyron.com/)
@@ -45,6 +49,5 @@ If you're here to view my work experience, you can [compile my CV yourself here]
 
 ## 📫 Connect
 
-- [Email](mailto:oliver.g.sk@gmail.com)
-- [Phone](tel:+421949853547)
-- [GitHub](https://github.com/okisioli)
+- Email: [oliver.g.sk@gmail.com](mailto:oliver.g.sk@gmail.com)
+- Phone: [+421949853547](tel:+421949853547)
