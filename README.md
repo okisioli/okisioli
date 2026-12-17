@@ -2,14 +2,13 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&color=2CE19D&vCenter=true&repeat=false&width=435&height=40&lines=%E2%96%88++Senior+Software+Engineer)](https://git.io/typing-svg)
 
-For the past **15+ years** I've been building **desktop, web, and mobile** applications across the **full software stack**, for the better part of the time in the .NET ecosystem. I love polished UIs as much as reliable backends, and lately, I'm shifting towards cloud-native development and **practical AI-assisted engineering**.
+For the past **15+ years** I've been building **desktop, web, and mobile** applications across the **full software stack**, for the better part of the time in the .NET ecosystem. I love crafting polished UIs as much as building and maintaining reliable backends and lately, I've beem shifting towards cloud-native development and **practical AI-assisted engineering**.
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&color=2CE19D&width=435&lines=%3E+backend%2C+desktop%2C+mobile;%3E+C%23%2C+ASP.NET+Core%2C+Entity+Framework;%3E+REST+API%2C+gRPC%2C+PostgreSQL;%3E+Java%2C+Spring+Boot%2C+JOOQ;%3E+WPF%2C+Avalonia%2C+MAUI%2C+Xamarin;%3E++Android%2C+Jetpack%2C+Flutter)](https://git.io/typing-svg)
 ## 🚀 What I Do
 
 - Build maintainable **APIs**, **backend services**, and **desktop & mobile applications**
 - Create native, intuitive, and accessible user interfaces and experiences
-- Work comfortably across **UI, backend, architecture, and DevOps**
 - **Modernize legacy systems** and reduce technical debt
 - **Improve developer workflows** and **application performance**
 
