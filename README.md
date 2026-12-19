@@ -5,14 +5,14 @@
 For the past **15+ years** I've been building **desktop, web, and mobile** applications across the **full software stack**, for the better part of the time in the .NET ecosystem. I love crafting polished UIs as much as building and maintaining reliable backends and lately, I've beem shifting towards cloud-native development and **practical AI-assisted engineering**.
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&color=2CE19D&width=435&lines=%3E+backend%2C+desktop%2C+mobile;%3E+C%23%2C+ASP.NET+Core%2C+Entity+Framework;%3E+REST+API%2C+gRPC%2C+PostgreSQL;%3E+Java%2C+Spring+Boot%2C+JOOQ;%3E+WPF%2C+Avalonia%2C+MAUI%2C+Xamarin;%3E++Android%2C+Jetpack%2C+Flutter)](https://git.io/typing-svg)
-## 🚀 What I Do
+## 🚀 What I do
 
 - Build maintainable **APIs**, **backend services**, and **desktop & mobile applications**
 - Create native, intuitive, and accessible user interfaces and experiences
 - **Modernize legacy systems** and reduce technical debt
 - **Improve developer workflows** and **application performance**
 
-## 💼 Work Experience
+## 💼 Work experience
 
 If you're here to view my work experience, you can...
 - 🏗️ [Compile my CV yourself here](https://github.com/okisioli/my-cv) (just for fun)<br/>
@@ -20,7 +20,7 @@ If you're here to view my work experience, you can...
 
 For now, here's a short overview of the things I've worked on:
 
-### On The Clock
+### On the clock
 - Live TV graphics, playout & production switching for [Chyron](https://chyron.com/)
 - WPF UI for military training & simulation software for [Bagira Systems](https://www.bagirasys.com/)
 - Hiring app with Snapchat-style stories for [Cleevio](https://cleevio.com/)
@@ -31,7 +31,7 @@ For now, here's a short overview of the things I've worked on:
 - .NET UI debugger for apps mixing WPF & WinForms
 - Front-end & design for an early Slovak take on Groupon
 
-### Pet Projects
+### Pet projects
 - Android app that turns **camera roll clips into live wallpapers**, rotating them on every unlock
 - **Spotify**-integrated cross-platform app providing a **different way to organize your music**
 - **Telegram bot that translates**, transcribes voice notes & talks back
@@ -39,7 +39,7 @@ For now, here's a short overview of the things I've worked on:
 - **Personal spending** and finances tracker with an **AI twist**
 - **Restaurant ratings** & discovery app with an **unique approach** to ranking
 
-## 🛠️ Core Stack
+## 🛠️ Core stack
 
 - **Languages & Frameworks:** C#, .NET Core, ASP.NET, WPF, WinForms, Java, Spring Boot, PostgreSQL
 - **Architecture & APIs:** REST, gRPC, MVVM, dependency injection, microservices, test-driven development
