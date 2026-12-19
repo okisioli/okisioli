@@ -23,12 +23,12 @@ For now, here's a short overview of the things I've worked on:
 ### On the clock
 - Live TV graphics, playout & production switching for [Chyron](https://chyron.com/)
 - WPF UI for military training & simulation software for [Bagira Systems](https://www.bagirasys.com/)
-- Hiring app with Snapchat-style stories for [Cleevio](https://cleevio.com/)
-- Desktop forex trading platform
-- Crypto insights app for Android
-- YouWakeMe, a double AppParade winner and a social alarm clock
-- Websites & internal tools for Masaryk University’s [faculty of law](https://www.law.muni.cz/content/en/)
-- .NET UI debugger for apps mixing WPF & WinForms
+- Android-native **hiring app with Snapchat-style stories** for [Cleevio](https://cleevio.com/)
+- **WPF-based** desktop forex trading platform 
+- A crypto insights **app for Android**, first Native, then Flutter
+- YouWakeMe, a double [AppParade](https://appparade.cz/) winner and a **social alarm clock**
+- **Website & internal tools** for Masaryk University’s [faculty of law](https://www.law.muni.cz/content/en/)
+- **.NET UI debugger** for apps mixing WPF & WinForms
 - Front-end & design for an early Slovak take on Groupon
 
 ### Pet projects
