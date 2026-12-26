@@ -32,12 +32,18 @@ For now, here's a short overview of the things I've worked on:
 - Front-end & design for an early Slovak take on Groupon
 
 ### Pet projects
+
 - Android app that turns **camera roll clips into live wallpapers**, rotating them on every unlock
 - **Spotify**-integrated cross-platform app providing a **different way to organize your music**
-- **Telegram bot that translates**, transcribes voice notes & talks back
-- Associated web tool that **subtitles social media content** (Reels, etc.)
 - **Personal spending** and finances tracker with an **AI twist**
 - **Restaurant ratings** & discovery app with an **unique approach** to ranking
+- [LNGHX](https://github.com/okisioli/langhacks), a fun, growing sandbox for playing with AI voice and translation APIs, including...
+  - **Telegram bot that translates**, transcribes voice notes & talks back
+  - Associated web tool that **subtitles social media content** (Reels, etc.)
+
+### Tools
+- [buildup](https://github.com/okisioli/buildup): Bulk-clean your source folders of accumulated build artifacts
+- [label-bootstrap](https://github.com/okisioli/label-bootstrap): Use the same set of labels for multiple repos
 
 ## 🛠️ Core stack
 
