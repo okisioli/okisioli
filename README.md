@@ -4,7 +4,8 @@
 
 For the past **15+ years** I've been building **desktop, web, and mobile** applications across the **full software stack**, for the better part of the time in the .NET ecosystem. I love crafting polished UIs as much as building and maintaining reliable backends and lately, I've beem shifting towards cloud-native development and **practical AI-assisted engineering**.
 
-> 👇 Scroll down for [work experience](https://github.com/okisioli/okisioli/blob/main/README.md#-work-experience)
+
+> 👇 Scroll down for [work experience](https://github.com/okisioli#-work-experience)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&color=2CE19D&width=435&lines=%3E+backend%2C+desktop%2C+mobile;%3E+C%23%2C+ASP.NET+Core%2C+Entity+Framework;%3E+REST+API%2C+gRPC%2C+PostgreSQL;%3E+Java%2C+Spring+Boot%2C+JOOQ;%3E+WPF%2C+Avalonia%2C+MAUI%2C+Xamarin;%3E++Android%2C+Jetpack%2C+Flutter)](https://git.io/typing-svg)
 
