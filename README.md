@@ -4,13 +4,23 @@
 
 For the past **15+ years** I've been building **desktop, web, and mobile** applications across the **full software stack**, for the better part of the time in the .NET ecosystem. I love crafting polished UIs as much as building and maintaining reliable backends and lately, I've beem shifting towards cloud-native development and **practical AI-assisted engineering**.
 
+> 👇 Scroll down for [work experience](https://github.com/okisioli/okisioli/blob/main/README.md#-work-experience)
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&color=2CE19D&width=435&lines=%3E+backend%2C+desktop%2C+mobile;%3E+C%23%2C+ASP.NET+Core%2C+Entity+Framework;%3E+REST+API%2C+gRPC%2C+PostgreSQL;%3E+Java%2C+Spring+Boot%2C+JOOQ;%3E+WPF%2C+Avalonia%2C+MAUI%2C+Xamarin;%3E++Android%2C+Jetpack%2C+Flutter)](https://git.io/typing-svg)
+
 ## 🚀 What I do
 
 - Build maintainable **APIs**, **backend services**, and **desktop & mobile applications**
 - Create native, intuitive, and accessible user interfaces and experiences
 - **Modernize legacy systems** and reduce technical debt
 - **Improve developer workflows** and **application performance**
+
+## 🛠️ Core stack
+
+- **Languages & Frameworks:** C#, .NET Core, ASP.NET, WPF, WinForms, Java, Spring Boot, PostgreSQL
+- **Architecture & APIs:** REST, gRPC, MVVM, dependency injection, microservices, test-driven development
+- **Mobile:** [Avalonia](https://avaloniaui.net/), Android SDK, [Jetpack](https://developer.android.com/jetpack), [Flutter](https://flutter.dev/), MAUI, Xamarin
+- **Cloud & Tools:** Azure, Docker, Git, GitHub Actions, Jenkins, [Supabase](https://supabase.com/), Firebase, [Sentry](https://sentry.io/welcome/), n8n, CLI, Codex
 
 ## 💼 Work experience
 
@@ -44,13 +54,6 @@ For now, here's a short overview of the things I've worked on:
 ### Tools
 - [buildup](https://github.com/okisioli/buildup): Bulk-clean your source folders of accumulated build artifacts
 - [label-bootstrap](https://github.com/okisioli/label-bootstrap): Use the same set of labels for multiple repos
-
-## 🛠️ Core stack
-
-- **Languages & Frameworks:** C#, .NET Core, ASP.NET, WPF, WinForms, Java, Spring Boot, PostgreSQL
-- **Architecture & APIs:** REST, gRPC, MVVM, dependency injection, microservices, test-driven development
-- **Mobile:** [Avalonia](https://avaloniaui.net/), Android SDK, [Jetpack](https://developer.android.com/jetpack), [Flutter](https://flutter.dev/), MAUI, Xamarin
-- **Cloud & Tools:** Azure, Docker, Git, GitHub Actions, Jenkins, [Supabase](https://supabase.com/), Firebase, [Sentry](https://sentry.io/welcome/), n8n, CLI, Codex
 
 ## 📫 Connect
 
